@@ -12,7 +12,7 @@ import utils.ConfigReader;
 public class LoginSteps {
 	LoginPage loginPage;
 
-	@Given("user launches the application")
+	@Given("user launches the given application")
 	public void launchApp() {
 		DriverFactory.initDriver(ConfigReader.get("browser"));
 		DriverFactory.getDriver().get(ConfigReader.get("app.url"));
