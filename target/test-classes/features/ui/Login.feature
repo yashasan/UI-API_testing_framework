@@ -2,7 +2,7 @@
 Feature: Login functionality
 
 Scenario Outline: Login with different credentials
-  Given user launches the application
+  Given user launches the given application
   When user logs in with username "<username>" and password "<password>"
   Then home page should be "<result>"
 
